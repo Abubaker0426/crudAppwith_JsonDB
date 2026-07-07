@@ -1,0 +1,34 @@
+{
+  "users": [
+    {
+      "id": "5",
+      "name": "Bbbob",
+      "email": "bob@example.com"
+    },
+    {
+      "id": "6",
+      "name": "akhil",
+      "email": "bob@example.com"
+    },
+    {
+      "id": "7",
+      "name": "Boaab",
+      "email": "bob@example.com"
+    },
+    {
+      "id": "8",
+      "name": "Bossb",
+      "email": "bob@example.com"
+    },
+    {
+      "id": "9",
+      "name": "abubaker",
+      "email": "bob@example.com"
+    },
+    {
+      "id": "a75d",
+      "name": "suhail",
+      "email": "basha@gmail.com"
+    }
+  ]
+}
